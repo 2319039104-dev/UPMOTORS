@@ -1,0 +1,362 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo-box {
+    background-color: red;
+    padding: 5px 8px;
+    margin-right: 8px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: red;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+}
+
+.btn-cotizar {
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 8px 18px;
+    margin-right: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-cotizar:hover {
+    background-color: darkred;
+}
+
+.user-icon {
+    font-size: 18px;
+}
+
+/* HERO SECTION */
+.hero {
+    background-color: #b31217;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-primary {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #eee;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: black;
+}
+
+/* registro*/
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1f2135;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor */
+.container {
+    width: 100%;
+    max-width: 450px;
+}
+
+/* Caja del formulario */
+.form-box {
+    background-color: #2a2d4a;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.form-box h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    color: #bfc3ff;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: #1c1f36;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border: 1px solid #ff2e2e;
+}
+
+/* Términos */
+.terms {
+    margin-bottom: 20px;
+    font-size: 13px;
+    color: #bfc3ff;
+}
+
+.terms input {
+    margin-right: 6px;
+}
+
+/* Botón */
+.btn-register {
+    width: 100%;
+    padding: 14px;
+    background-color: #e22b2b;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-register:hover {
+    background-color: #c41f1f;
+}
+
+/* Link login */
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #bfc3ff;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #ff2e2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+/* login*/
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1f2135;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor */
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Caja */
+.form-box {
+    background-color: #2a2d4a;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.form-box h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    color: #bfc3ff;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background-color: #1c1f36;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border: 1px solid #ff2e2e;
+}
+
+/* Opciones */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #bfc3ff;
+    margin-bottom: 20px;
+}
+
+.options input {
+    margin-right: 5px;
+}
+
+.forgot {
+    color: #ff2e2e;
+    text-decoration: none;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+/* Botón */
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #e22b2b;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #c41f1f;
+}
+
+/* Link registro */
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #000000;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #ff2e2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
